@@ -98,3 +98,10 @@ Performa listing Airbnb di Bangkok ditentukan oleh 3 faktor utama lokasi:
 2. Akses ≤500 m ke transportasi umum menaikkan okupansi dan harga. Area walkable stabil dengan nilai okupansi  0.86 dan harga 1.679 THB, sementara titik interchange seperti Asok unggul dengan niali 1.48 booking dan harga 2.382 THB. Wisatawan lebih memprioritaskan mobilitas cepat dibanding lokasi ramai tanpa akses transit.
 3. Kedekatan dengan pusat wisata (≤1 km) jadi faktor kunci yang membuat properti lebih kompetitif, host bisa memasang harga premium sekitar 2.051 THB sambil tetap menjaga okupansi tinggi sekitar 93% di atas rata-rata. Area ini menjadi “zona aman” investasi karena permintaan stabil wisatawan lebih memprioritaskan akses cepat ke wisata dibanding fasilitas properti
 4. Strategi yang berfokus pada margin (harga premium) paling optimal dijalankan pada properti di sekitar Central World atau pusat CBD. Sebaliknya, strategi yang berfokus pada Volume (tingkat okupansi) menuntut kedekatan dengan stasiun BTS/MRT. Pada akhirnya lokasi strategis adalah fondasi utama, namun optimasi Judul Listing (SEO), tipe kamar, kepadatan tempat wisata, fasilitas dan jenis durasi bisa menjadi pengaruh lain diluar faktor spasial atau jarak
+
+
+Note: Frame dipublic kadang gak sesuai
+
+![1776956765378](image/README/1776956765378.png)
+
+![1776956801323](image/README/1776956801323.png)
