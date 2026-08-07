@@ -96,8 +96,6 @@ Performa listing Airbnb di Bangkok ditentukan oleh 3 faktor utama lokasi:
 4. Strategi yang berfokus pada margin (harga premium) paling optimal dijalankan pada properti di sekitar Central World atau pusat CBD. Sebaliknya, strategi yang berfokus pada Volume (tingkat okupansi) menuntut kedekatan dengan stasiun BTS/MRT. Pada akhirnya lokasi strategis adalah fondasi utama, namun optimasi Judul Listing (SEO), tipe kamar, kepadatan tempat wisata, fasilitas dan jenis durasi bisa menjadi pengaruh lain diluar faktor spasial atau jarak
 
 
-Note: Frame dipublic kadang gak sesuai
-
 ![1776956765378](image/README/1776956765378.png)
 
 ![1776956801323](image/README/1776956801323.png)
