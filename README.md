@@ -1,9 +1,5 @@
 # Bangkok Airbnb Spatial & Performance Analysis: Uncovering the "Golden Spot"
 
-Link Video: https://youtu.be/2iIQ6d_hKsE
-
-Link PPT: https://canva.link/wf3q2skyh50mnla
-
 Link Tableau: https://public.tableau.com/app/profile/imam.mulyana/viz/AirbnbListingsinBangkok/MainDashboard?publish=yes
 
 ## 1. Deskripsi Proyek
